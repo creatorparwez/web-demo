@@ -1,3 +1,5 @@
+import FavouriteButton from "@/components/FavoriteButton";
+
 export default async function ({ params }) {
   const { id } = await params;
 
@@ -12,7 +14,8 @@ export default async function ({ params }) {
       <p>{product.price}</p>
       <p>{product.description}</p>
       <p>{product.category}</p>
-      <img src={product.image}></img>
+      <img src={product.image} className="w-[200]"></img>
+      <FavouriteButton/>
     </div>
   );
 }
